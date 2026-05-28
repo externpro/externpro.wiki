@@ -1,5 +1,16 @@
 # externpro GitHub Statistics
 
+Today I am celebrating the amount of work and forward progress that has been made in the last year. It's been a year of focused progress. I'm grateful for the opportunity to work on this project and the things I've learned along the way.
+
+One year ago, I left my job at Space Dynamics Laboratory and turned my focus to making externpro the project I envisioned it to be since its inception. I plan to make a few follow-on posts detailing what externpro was a year ago and what it has become. I'm thrilled with what's been accomplished. It wouldn't have been possible while working full time at SDL. I could relate to a post I recently saw [on LinkedIn](https://www.linkedin.com/posts/marekzp_an-engineer-on-the-team-recently-changed-ugcPost-7462422479454564352-RYEX/):
+>An engineer on the team recently changed their job title in Slack to Senior Claude Reviewer. It's not funny. If the future of software engineering is humans staring at agent-generated diffs until their souls leave their bodies, then we will have an exodus of the most talented and experienced people leave the profession.
+
+While I certainly wasn't reviewing Claude-generated code at SDL (their policy when I left was to not use AI tools), I was burdened with reviewing code from a team where few paid attention to the details. I worked with managers who never appreciated or recognized what I brought to the table and [made happen](https://smanders.github.io/work-history.html#space-dynamics-laboratory-2003-2025).
+
+It's been a refreshing change of pace to work on externpro full time with no distractions. I'm able to be more of a software engineer and developer again, dropping the "Senior Code Reviewer" job title I felt had become my role at SDL.
+
+With some AI assistance, I created a python script that pulls statistics from the GitHub API for each repository and displays them in a table.
+
 ## Repository Statistics
 
 | Repository | Releases | Pull Requests | Commits |
